@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sedan+SC&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/4040dcaaf1.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <main>
+        <section class="left">
+            <div class="profile">
+                <img src="man.jpg"/>
+                <p>John Doe</p>
+            </div>
+            <div class="nav">
+                <i class="fa-solid fa-list-ul"></i>
+                <a href="#board">Dashboard</a>
+            </div>
+            <div class="nav">
+                <i class="fa-solid fa-tags"></i>
+                <a href="#data">Data</a>
+            </div>
+            <div class="nav">
+                <i class="fa-solid fa-user"></i>
+                <a href="#users">Users</a>
+            </div>
+            <div class="nav">
+                <i class="fa-solid fa-calendar-days"></i>
+                <a href="#schedule">Schedule</a>
+            </div>
+            <div class="nav">
+                <i class="fa-solid fa-gear"></i>
+                <a href="#contact">Contact</a>
+            </div>
+        </section>
+        <section class="right">
+            <header>
+                <h1>DASHBOARD</h1>
+                <input placeholder="Search..."/>
+            </header>
+            <article id="board">
+                <div>
+                    <h3>Activities</h3>
+                    <p>May-June 2023</p>
+                </div>
+                <div>
+                    <img src="BarGraph.png" alt="Graph"/>
+                </div>
+            </article>
+            <article id="data">
+                <h2>Dashboard Data</h2>
+                <div class="card-con">
+                    <div class="card1 card">
+                        <i class="fa-solid fa-dollar-sign"></i>
+                        <p class="cardHead">Total Revenue</p>
+                        <p class="cardData">$4,56,4322</p>
+                    </div>
+                    <div class="card2 card">
+                        <i class="fa-solid fa-tag"></i>
+                        <p class="cardHead">Total Transaction</p>
+                        <p class="cardData">1,450</p>
+                    </div>
+                    <div class="card3 card">
+                        <i class="fa-solid fa-thumbs-up"></i>
+                        <p class="cardHead">Total Likes</p>
+                        <p class="cardData">1,234</p>
+                    </div>
+                    <div class="card4 card">
+                        <i class="fa-solid fa-user"></i>
+                        <p class="cardHead">Total Users</p>
+                        <p class="cardData">856</p>
+                    </div>
+                </div>
+            </article>
+            <article id="users"></article>
+            <article id="schedule"></article>
+            <article id="contact"></article>
+            <footer></footer>
+        </section>
+    </main>
+</body>
+</html>
