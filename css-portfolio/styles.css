@@ -167,3 +167,100 @@ header > input:focus {
         rgba(148,187,233,1) 100%
     );
 }
+#users {
+    margin-top: 50px;
+    margin-left: 70px;
+}
+
+#users>h2 {
+    text-align: center;
+    text-decoration: underline;
+}
+
+table {
+    width: 95%;
+    border-collapse: collapse;
+    border-radius: 20px;
+    background-color: white;
+}
+
+table th,
+table td {
+    padding: 15px 100px;
+    text-align: left;
+
+}
+
+table th {
+    background-color: #a39696;
+    font-weight: 600;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tbody tr:hover{
+    background-color: #eaeaea;
+}
+
+#schedule {
+    background-color: white;
+    border-radius: 30px;
+    height: 450px;
+    margin-top: 80px;
+    overflow-y: scroll;
+    max-height: 400px;
+    margin-left: 70px;
+}
+
+.schedule-head {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.schedule-head >h3 {
+    margin-left: 20px;
+    font-weight: 600;
+    font-size: 25px;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.schedule-head p {
+    margin-right: 20px;
+    font-weight: 400;
+    font-size: 15px;
+    margin-top: 0;
+}
+
+.meets {
+    margin-top: 0;
+    margin-bottom: 1px;
+    margin-left: 10px;
+}
+
+.head {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.details {
+    font-size: 16px;
+    font-weight: 400;
+    color: #99999999;
+}
+
+.schedule-details div:nth-child(odd) {
+    margin-left: 20px;
+    margin-bottom: 10px;
+    border-left: 3px solid #9bdd7c;
+}
+
+.schedule-details div:nth-child(even) {
+    margin-left: 20px;
+    margin-bottom: 10px;
+    border-left: 3px solid #6972c3;
+}
